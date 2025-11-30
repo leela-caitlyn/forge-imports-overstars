@@ -1,0 +1,106 @@
+{
+	id: "4DF81229A5970250"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			type: "xp"
+			xp: 10
+		}
+		{ count: 5, item: "minecraft:oak_log" }
+		{ count: 2, item: "minecraft:iron_ingot" }
+		{
+			item: {
+				Count: 1
+				id: "magistuarmory:stone_rondache"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ item: "minecraft:cactus" }
+		{ count: 10, item: "minecraft:torch" }
+		{ count: 7, item: "minecraft:arrow" }
+		{ count: 3, item: "minecraft:redstone" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:iron_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 2, item: "minecraft:tnt" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 2, item: "minecraft:glowstone_dust" }
+		{ item: "majruszsdifficulty:golden_bandage" }
+		{ item: "paraglider:spirit_orb" }
+		{ count: 3, item: "minecraft:quartz" }
+		{ count: 2, item: "minecraft:emerald" }
+		{ count: 50, item: "minecraft:stick" }
+		{ count: 3, item: "minecraft:lapis_lazuli" }
+		{ item: "minecraft:diamond" }
+		{ item: "sophisticatedbackpacks:backpack" }
+		{
+			item: {
+				Count: 1
+				id: "sophisticatedstorage:copper_chest"
+				tag: {
+					woodType: "oak"
+				}
+			}
+		}
+		{ count: 8, item: "minecraft:glow_berries" }
+		{ item: "minecraft:golden_apple" }
+		{ count: 3, item: "minecraft:golden_carrot" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:regeneration"
+				}
+			}
+		}
+		{ item: "sophisticatedstorage:basic_to_gold_tier_upgrade" }
+		{ item: "immersive_aircraft:gyrodyne" }
+		{
+			item: {
+				Count: 1
+				id: "magistuarmory:gold_concavehalberd"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:iron_chakram"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+	]
+	title: "&eCommon Reward"
+	use_title: true
+}

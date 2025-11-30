@@ -1,0 +1,1 @@
+blastFurnace.removeByInput(<item:minecraft:iron_ingot>);

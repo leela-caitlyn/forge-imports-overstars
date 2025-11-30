@@ -1,0 +1,2 @@
+mods.recipestages.Recipes.setContainerStages("net.p3pp3rf1y.sophisticatedcore.upgrades.crafting.CraftingItemHandler$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);
+mods.recipestages.Recipes.setContainerStages("net.p3pp3rf1y.sophisticatedcore.util.RecipeHelper$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);

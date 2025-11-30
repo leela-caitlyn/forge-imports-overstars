@@ -1,0 +1,586 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "powerful_tech"
+	group: "72EBEA6CBCBFC3D3"
+	hide_quest_details_until_startable: true
+	id: "264E8A62CB9AD362"
+	images: [
+		{
+			height: 8.0d
+			image: "steampunkrpg_content:item/eye-of-ender"
+			rotation: 0.0d
+			width: 8.0d
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			height: 4.0d
+			image: "steampunkrpg_content:item/wiazardsbottle"
+			rotation: 0.0d
+			width: 4.0d
+			x: 10.0d
+			y: -5.5d
+		}
+		{
+			height: 4.0d
+			image: "steampunkrpg_content:item/redstonedust"
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.5d
+			y: 7.0d
+		}
+		{
+			height: 4.0d
+			image: "steampunkrpg_content:item/enderpearl"
+			rotation: 0.0d
+			width: 4.0d
+			x: -9.5d
+			y: 7.0d
+		}
+		{
+			height: 4.0d
+			image: "steampunkrpg_content:item/nether-star"
+			rotation: 0.0d
+			width: 4.0d
+			x: -9.5d
+			y: -6.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:block/light_block_15"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.0d
+			image: "steampunkrpg:textures/chapterthree.png"
+			rotation: 0.0d
+			width: 17.0d
+			x: 0.0d
+			y: -12.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"062D9AB00FB73D4D"
+				"2E8A73185BD9C502"
+				"2F6358B94249863F"
+				"48AEA5E2B93A82CB"
+			]
+			description: ["Wait you actually crafted it??? I made it up as a myth in what would happen when you combined the most powerful elements... But it actually exists!!?? I was not expecting that, well i guess have a look at Chapter 4 to see what you can do with it :) (trust me its creative...)."]
+			id: "4664BC6ECEB49555"
+			rewards: [{
+				id: "601FFEDD139AEBB1"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "hexagon"
+			size: 2.5d
+			subtitle: "Apparantly This Shouldn't Exist"
+			tasks: [{
+				id: "6CA6553AA66E4007"
+				item: "steampunkrpg_content:orb_of_existence"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0EF8ED7F6DE9EFDE"
+				"78357F061E314B57"
+				"3A71B072F31398A5"
+				"520A11A0EE8F307C"
+				"42359C992DE53733"
+				"15AEA130ABB59305"
+				"08724545903B6722"
+				"7C9DF38844290F02"
+				"1FE4092D3946C00D"
+			]
+			description: ["Legends believed the Star of Life held the essence of creation itself, granting its wielder the power to heal the sick and bring fallen warriors back to life. But such power came at a cost. Those who sought to claim it were forced to confront all the evil bosses and forces that dispersed in the dimensions. Some were noble and used its gifts to build great empires; others were wicked and unleashed ruin upon the world. All that is left of it now is a dormant relic."]
+			hide_dependent_lines: true
+			icon: "steampunkrpg_content:star_of_life"
+			id: "2E8A73185BD9C502"
+			rewards: [{
+				id: "42CF9380C65C829C"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "The Creation Of Souls"
+			tasks: [{
+				id: "5469D3854CDBF7F8"
+				item: "steampunkrpg_content:star_of_life"
+				type: "item"
+			}]
+			title: "Lord Of The Creatures"
+			x: -2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"3C388383B69ACD40"
+				"0B954E0D222E9D34"
+				"61B8ACF4E3372B86"
+				"23F9D73F0BEE7627"
+				"3F23BD74268B4453"
+			]
+			description: ["Forged by a forgotten civilization with advanced arcane knowledge, the Quantum Defier is rumored to manipulate fate—skipping through timelines, reversing mistakes, or even glimpsing the threads of alternate possibilities. The civilization used this powerful item to create the most advanced of technologies to dominate the world of their present time, however, greed ultimately turned out victorious."]
+			hide_dependent_lines: true
+			icon: "steampunkrpg_content:quantum_defier"
+			id: "062D9AB00FB73D4D"
+			rewards: [{
+				id: "11C7A6A8D8969C9E"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Time Travelling?"
+			tasks: [{
+				id: "16CF62E2CFEE9318"
+				item: "steampunkrpg_content:quantum_defier"
+				type: "item"
+			}]
+			title: "Lord Of Technology"
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"73230DDEDCE3ECEE"
+				"3E4A2DE1EF833E0A"
+				"70DA470D4D03DD56"
+				"16874F0C5859E581"
+				"693949C8798CB455"
+				"411BADC173A5C9E0"
+				"399A737F54A5B3D1"
+			]
+			description: ["Legends say adventurers use to venture into the dungeons to claim its power, only to vanish, destroyed by traps, curses, or the powerful forces of evil dominated in the dungeons. Some say the gem has no unique power and was a myth created to cause conflict between the forces lying deep underground and above the surface, for either one to take over its enemies long standing territories."]
+			hide_dependent_lines: true
+			icon: "steampunkrpg_content:gem_of_rpg"
+			id: "2F6358B94249863F"
+			rewards: [{
+				id: "77773EDE11015129"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Deep In The Dungeons"
+			tasks: [{
+				id: "72164884A14DE652"
+				item: "steampunkrpg_content:gem_of_rpg"
+				type: "item"
+			}]
+			title: "Lord Of The Dungeons"
+			x: -2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"1C275F9F4D4E8326"
+				"13D1DE0BAAE7626D"
+				"73DB1518ABCFCC08"
+				"2145C34B679494EE"
+				"508515C0556E2FFD"
+				"502DF64C602B9863"
+			]
+			description: [
+				"Long ago, before the Dimensions was tamed, a powerful wizard discovered a hidden well deep in the Old Growth Forest biome. The water shimmered with a glow that danced like starlight, and when he drank, he gained the ability to command all the spells he desired and harness all the mana he ever needed. But with every sip, his desires grew."
+				""
+				"Greedy for more power, he drank until he lost himself, as the tremendous amount of mana caused his body vanishing into the Void. Some say the wizard became a wandering spirit, forever trapped between worlds. Before he disappeared, he created the Wizard’s Magic Drink, a potion meant to share his power—but it was never able to be opened to drink, and therefore was turned into an artifact."
+			]
+			hide_dependent_lines: true
+			icon: "steampunkrpg_content:wizards_magic_drink"
+			id: "48AEA5E2B93A82CB"
+			rewards: [{
+				id: "4CE7D8579EF0BF06"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Legend Of The Greedy Wizard"
+			tasks: [{
+				id: "5EDB98DEF3C1D10F"
+				item: "steampunkrpg_content:wizards_magic_drink"
+				type: "item"
+			}]
+			title: "Lord Of Magic"
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "0EF8ED7F6DE9EFDE"
+			tasks: [{
+				id: "41378AC51970424D"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "78357F061E314B57"
+			tasks: [{
+				id: "47664A25C22D4AE8"
+				item: "bosses_of_mass_destruction:ancient_anima"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "1FE4092D3946C00D"
+			tasks: [{
+				id: "6F6598FBBFDB6A51"
+				item: "minecraft:sculk_catalyst"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "3A71B072F31398A5"
+			tasks: [{
+				id: "5C5DBC1DB5D36274"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "42359C992DE53733"
+			tasks: [{
+				id: "4C8D7567CC4ED458"
+				item: "bosses_of_mass_destruction:void_thorn"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "15AEA130ABB59305"
+			tasks: [{
+				id: "0AF025518F008259"
+				item: "cataclysm:ignitium_ingot"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "08724545903B6722"
+			tasks: [{
+				id: "32F0917A2EB1F02E"
+				item: "cataclysm:tidal_claws"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "520A11A0EE8F307C"
+			tasks: [{
+				id: "3D841F0AF3BDF63D"
+				item: "cataclysm:sandstorm_in_a_bottle"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "7C9DF38844290F02"
+			tasks: [{
+				id: "62A6AEECF2FA4310"
+				item: "cataclysm:monstrous_horn"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "3E4A2DE1EF833E0A"
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "05AEBFF1CAB1CE1D"
+				item: "steampunkrpg_content:dungeon_token"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "693949C8798CB455"
+			tasks: [{
+				count: 4L
+				id: "7DBC3BF53257A007"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "411BADC173A5C9E0"
+			tasks: [{
+				id: "4696C842C7174DD7"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "0B954E0D222E9D34"
+			tasks: [{
+				count: 2L
+				id: "1C0379F6846211C4"
+				item: "mekanism:pellet_polonium"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "61B8ACF4E3372B86"
+			tasks: [{
+				id: "69C9CEAA0EE55548"
+				item: "mekanism:ultimate_energy_cube"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "3C388383B69ACD40"
+			tasks: [{
+				id: "4287AAA47079B4A0"
+				item: "mekanism:qio_drive_supermassive"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "23F9D73F0BEE7627"
+			tasks: [{
+				count: 2L
+				id: "4CC9867770CA13CF"
+				item: "ad_astra:glacio_stone"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "3F23BD74268B4453"
+			tasks: [{
+				id: "71CE890955FC52BB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 3
+						}
+					}
+					id: "immersiveengineering:railgun"
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "13D1DE0BAAE7626D"
+			tasks: [{
+				id: "0A06C4D84CD90250"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:priest_chestplate"
+					tag: {
+						Damage: 0
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "1C275F9F4D4E8326"
+			tasks: [{
+				count: 4L
+				id: "373735AE470B31F3"
+				item: "irons_spellbooks:blank_rune"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "2145C34B679494EE"
+			tasks: [{
+				id: "7CE8E914411F77DE"
+				item: "irons_spellbooks:blood_staff"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "502DF64C602B9863"
+			tasks: [{
+				id: "3605785C76D1A9F5"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:necronomicon_spell_book"
+					tag: {
+						ISBEnhance: "irons_spellbooks:raise_dead"
+						ISB_Spells: {
+							data: [
+								{
+									id: "irons_spellbooks:blood_slash"
+									index: 0
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blood_step"
+									index: 1
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:ray_of_siphoning"
+									index: 2
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blaze_storm"
+									index: 3
+									level: 5
+									locked: 1b
+								}
+							]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "73DB1518ABCFCC08"
+			tasks: [{
+				id: "57228C78C75455AE"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "70DA470D4D03DD56"
+			tasks: [{
+				id: "4C686F89172E3379"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "73230DDEDCE3ECEE"
+			tasks: [{
+				id: "5A299D79B3CFC0F0"
+				item: "quest_token_api:quest_token"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "16874F0C5859E581"
+			tasks: [{
+				id: "4E62AA3C85B2F01E"
+				item: "steampunkrpg_contracts:empty_contract"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "508515C0556E2FFD"
+			tasks: [{
+				id: "42F9F8DFFD353723"
+				item: "irons_spellbooks:lightning_bottle"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6D924D2E15240414"]
+			id: "399A737F54A5B3D1"
+			tasks: [{
+				count: 2L
+				id: "62AF7636A3D9393B"
+				item: "voidscape:voidic_crystal"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+	]
+	title: "&fChapter 3: &e&lMastering &bElements"
+}

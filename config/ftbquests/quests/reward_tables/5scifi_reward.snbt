@@ -1,0 +1,43 @@
+{
+	id: "0309D923254C2238"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ count: 16, item: "mekanism:basic_universal_cable" }
+		{ count: 12, item: "mekanism:advanced_universal_cable" }
+		{ count: 6, item: "mekanism:elite_universal_cable" }
+		{ count: 4, item: "mekanism:ultimate_universal_cable" }
+		{ item: "mekanism:basic_chemical_tank" }
+		{ item: "mekanism:basic_fluid_tank" }
+		{ item: "mekanism:configurator" }
+		{ item: "mekanism:network_reader" }
+		{ item: "mekanism:dictionary" }
+		{ item: "mekanism:gauge_dropper" }
+		{ count: 2, item: "mekanism:upgrade_speed" }
+		{ item: "mekanism:upgrade_energy" }
+		{ item: "mekanism:upgrade_anchor" }
+		{
+			item: {
+				Count: 1
+				id: "mekanismtools:iron_paxel"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 2, item: "mekanism:alloy_infused" }
+		{ count: 2, item: "mekanism:alloy_reinforced" }
+		{ item: "mekanism:alloy_atomic" }
+		{ count: 2, item: "mekanism:basic_control_circuit" }
+		{ count: 2, item: "mekanism:advanced_control_circuit" }
+		{ item: "mekanism:elite_control_circuit" }
+		{ count: 2, item: "mekanism:enriched_carbon" }
+		{ count: 2, item: "mekanism:enriched_redstone" }
+		{ count: 3, item: "mekanism:dust_diamond" }
+		{ item: "mekanism:ingot_refined_obsidian" }
+		{ count: 3, item: "mekanism:ingot_osmium" }
+		{ count: 2, item: "mekanism:ingot_tin" }
+	]
+	title: "&5Sci-Fi Reward"
+	use_title: true
+}

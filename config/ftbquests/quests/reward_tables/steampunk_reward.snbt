@@ -1,0 +1,40 @@
+{
+	id: "15FC6F6FD8C9A43F"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 4, item: "create:shaft" }
+		{ count: 5, item: "create:cogwheel" }
+		{ count: 3, item: "create:large_cogwheel" }
+		{ count: 7, item: "create:belt_connector" }
+		{ item: "create:brown_toolbox" }
+		{ count: 2, item: "create:rose_quartz" }
+		{ count: 2, item: "create:polished_rose_quartz" }
+		{ item: "create:powdered_obsidian" }
+		{ count: 2, item: "create:electron_tube" }
+		{ item: "create:blaze_cake" }
+		{ count: 3, item: "create:bar_of_chocolate" }
+		{ count: 4, item: "create:sweet_roll" }
+		{ count: 5, item: "create:chocolate_glazed_berries" }
+		{ count: 3, item: "create:honeyed_apple" }
+		{ count: 2, item: "create:raw_zinc" }
+		{ count: 5, item: "create:andesite_alloy" }
+		{ count: 2, item: "create:zinc_ingot" }
+		{ count: 2, item: "create:experience_nugget" }
+		{ count: 3, item: "create:copper_sheet" }
+		{ count: 3, item: "create:iron_sheet" }
+		{
+			item: {
+				Count: 1
+				id: "create:super_glue"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 2, item: "create:golden_sheet" }
+		{ item: "create:hand_crank" }
+	]
+	title: "&6Steampunk Reward"
+	use_title: true
+}

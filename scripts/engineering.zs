@@ -1,0 +1,2 @@
+mods.itemstages.ItemStages.createModRestriction("immersiveengineering", "engineering").preventInventory(false).preventPickup(false);
+mods.recipestages.Recipes.setRecipeStageByMod("engineering", "immersiveengineering");

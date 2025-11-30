@@ -1,0 +1,60 @@
+{
+	id: "74F0EBF4EA0225B1"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ count: 3, item: "immersiveengineering:component_iron" }
+		{ count: 2, item: "immersiveengineering:component_steel" }
+		{ count: 8, item: "immersiveengineering:stick_treated" }
+		{ count: 3, item: "immersiveengineering:stick_iron" }
+		{ count: 15, item: "immersiveengineering:hemp_fiber" }
+		{ count: 3, item: "immersiveengineering:hemp_fabric" }
+		{ count: 3, item: "immersiveengineering:coal_coke" }
+		{ count: 3, item: "immersiveengineering:wire_copper" }
+		{ count: 2, item: "immersiveengineering:wire_electrum" }
+		{ count: 2, item: "immersiveengineering:wire_aluminum" }
+		{ count: 2, item: "immersiveengineering:ingot_aluminum" }
+		{ count: 2, item: "immersiveengineering:ingot_lead" }
+		{ count: 2, item: "immersiveengineering:ingot_silver" }
+		{ count: 2, item: "immersiveengineering:ingot_nickel" }
+		{ item: "immersiveengineering:ingot_uranium" }
+		{ item: "immersiveengineering:ingot_constantan" }
+		{ item: "immersiveengineering:ingot_electrum" }
+		{ item: "immersiveengineering:ingot_steel" }
+		{
+			count: 2
+			item: {
+				Count: 1
+				id: "immersiveengineering:hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "immersiveengineering:wirecutter"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						Items: [ ]
+						Size: 23
+					}
+				}
+				id: "immersiveengineering:toolbox"
+			}
+		}
+		{ count: 3, item: "immersiveengineering:wirecoil_copper" }
+		{ count: 2, item: "immersiveengineering:conveyor_basic" }
+	]
+	title: "&4Engineers Reward"
+	use_title: true
+}

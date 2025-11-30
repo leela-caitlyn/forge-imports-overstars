@@ -1,0 +1,4 @@
+mods.recipestages.Recipes.setContainerStages("com.refinedmods.refinedstorage.apiimpl.network.node.GridNetworkNode$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);
+mods.recipestages.Recipes.setContainerStages("com.refinedmods.refinedstorageaddons.item.WirelessCraftingGrid$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);
+mods.recipestages.Recipes.setContainerStages("com.refinedmods.refinedstorage.apiimpl.autocrafting.CraftingPattern$DummyCraftingContainer$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);
+mods.recipestages.Recipes.setContainerStages("com.simibubi.create.content.kinetics.crafter.MechanicalCraftingInventory$1", ["steampunk", "advancedsteampunk", "engineering", "space", "scifi"]);

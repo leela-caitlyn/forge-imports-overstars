@@ -1,0 +1,43 @@
+{
+  "profession": "morevillagers:hunter",
+  "removeOtherTrades": false,
+  "maxTrades": 3,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:basic_hunting_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:hunter_basic_hunting_contract_for_empty_contract"
+    },
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:big_hunt_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:hunter_big_hunt_contract_for_empty_contract"
+    }
+  ]
+}

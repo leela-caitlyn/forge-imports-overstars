@@ -1,0 +1,25 @@
+{
+  "profession": "minecraft:librarian",
+  "removeOtherTrades": false,
+  "maxTrades": 3,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:library_restock_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:librarian_library_restock_contract_for_empty_contract"
+    }
+  ]
+}

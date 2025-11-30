@@ -1,0 +1,10 @@
+{
+	chapter_groups: [
+		{ id: "691ECEA9A5501200", title: "&f&lVillager Contracts" }
+		{ id: "2160A0BD1700DC33", title: "&f&lScroll Quests" }
+		{ id: "72EBEA6CBCBFC3D3", title: "&f&lMain Questline" }
+		{ id: "4CE9E5887093CBDD", title: "&f&lTech Progression" }
+		{ id: "3934FAB8AEC1873D", title: "&f&lAdventure" }
+		{ id: "7FB14EEA12BA55FB", title: "&f&lStorage" }
+	]
+}

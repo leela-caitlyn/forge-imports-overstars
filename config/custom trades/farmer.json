@@ -1,0 +1,78 @@
+{
+  "profession": "minecraft:farmer",
+  "removeOtherTrades": false,
+  "maxTrades": 4,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:wheat_gather_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:farmer_wheat_gather_contract_for_empty_contract"
+    },
+    {"offer": {
+        "itemKey": "steampunkrpg_contracts:vegetable_harvest_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:farmer_vegetable_harvest_contract_for_empty_contract"
+    },
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:feast_prep_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:farmer_feast_prep_contract_for_empty_contract"
+    },
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:massive_harvest_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:farmer_massive_harvest_contract_for_empty_contract"
+    }
+  ]
+}

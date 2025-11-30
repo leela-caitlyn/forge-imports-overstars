@@ -1,0 +1,228 @@
+{
+	id: "062AC579E0EA6C16"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 15, item: "minecraft:diamond" }
+		{ item: "sophisticatedbackpacks:diamond_backpack" }
+		{ item: "minecraft:nether_star" }
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:whisperwind"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 45, item: "minecraft:gold_ingot" }
+		{ count: 60, item: "minecraft:lapis_lazuli" }
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:netherite_greathammer"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:brimstone_claymore"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:thunderbrand"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:stars_edge"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{ count: 12, item: "paraglider:spirit_orb" }
+		{ item: "minecraft:enchanted_golden_apple" }
+		{
+			item: {
+				Count: 1
+				id: "relics:spatial_sign"
+				tag: {
+					abilities: {
+						seal: {
+							points: 0
+							stats: {
+								time: 3.96044d
+							}
+						}
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "relics:aqua_walker"
+				tag: {
+					abilities: {
+						walking: {
+							points: 0
+							stats: {
+								time: 55.03072d
+							}
+						}
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "relics:rage_glove"
+				tag: {
+					abilities: {
+						phlebotomy: {
+							points: 0
+							stats: {
+								attack_speed: 0.00939d
+								heal: 2.0E-4d
+								movement_speed: 0.01152d
+							}
+						}
+						rage: {
+							points: 0
+							stats: {
+								dealt_damage: 0.0579d
+								duration: 3.79491d
+								incoming_damage: 0.04913d
+							}
+						}
+						spurt: {
+							points: 0
+							stats: {
+								cooldown: 16.00437d
+								damage: 0.2139d
+								distance: 5.08039d
+							}
+						}
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "relics:hunter_belt"
+				tag: {
+					abilities: {
+						slots: {
+							points: 0
+							stats: {
+								charm: 1.47828d
+							}
+						}
+						training: {
+							points: 0
+							stats: {
+								damage: 1.78676d
+							}
+						}
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "magistuarmory:netherite_concavehalberd"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "simplyswords:caelestis"
+				tag: {
+					Damage: 0
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "irons_spellbooks:blaze_spell_book"
+				tag: {
+					ISB_Spells: {
+						data: [ ]
+						maxSpells: 10
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+			}
+		}
+		{ count: 30, item: "irons_spellbooks:arcane_essence" }
+		{ item: "paraglider:anti_vessel" }
+		{ count: 50, item: "minecraft:emerald" }
+		{ count: 100, item: "minecraft:iron_ingot" }
+		{ count: 100, item: "minecraft:quartz" }
+		{ count: 15, item: "minecraft:golden_apple" }
+		{
+			count: 3
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:sharpness"
+						lvl: 5s
+					}]
+				}
+			}
+		}
+		{
+			count: 2
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:power"
+						lvl: 5s
+					}]
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 4s
+					}]
+				}
+			}
+		}
+		{ count: 80, item: "minecraft:golden_carrot" }
+		{ item: "minecraft:netherite_ingot" }
+	]
+	title: "&dLegendary Reward"
+	use_title: true
+}

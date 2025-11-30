@@ -1,0 +1,43 @@
+{
+  "profession": "morevillagers:miner",
+  "removeOtherTrades": false,
+  "maxTrades": 3,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:quick_mine_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:miner_quick_mine_contract_for_empty_contract"
+    },
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:mining_trip_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:miner_mining_trip_contract_for_empty_contract"
+    }
+  ]
+}

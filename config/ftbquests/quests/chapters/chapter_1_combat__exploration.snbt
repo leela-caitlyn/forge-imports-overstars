@@ -1,0 +1,1895 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1_combat__exploration"
+	group: "72EBEA6CBCBFC3D3"
+	hide_quest_details_until_startable: true
+	id: "578BEFE4744BF79E"
+	images: [
+		{
+			height: 4.0d
+			image: "steampunkrpg:textures/chapterone.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 5.0d
+			y: -17.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.5d
+			y: -13.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: -10.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -9.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -13.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -12.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -11.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: -8.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/swim_speed.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.0d
+			y: -14.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/end_crystal"
+			rotation: 0.0d
+			width: 2.0d
+			x: 15.5d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "quark:textures/attribute/armor_toughness.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.0d
+			y: -10.0d
+		}
+		{
+			height: 1.0d
+			image: "supplementaries:textures/map_marker/nether_portal.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "farmersdelight:block/stove_front_on"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:item/end_portal_frame"
+			rotation: 0.0d
+			width: 2.0d
+			x: 14.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "voidscape:item/astral_crystal"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			height: 30.0d
+			image: "steampunkrpg:textures/chone.png"
+			order: -1
+			rotation: 0.0d
+			width: 40.0d
+			x: 5.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/hypixel/crafting_arrow"
+			rotation: -13.0d
+			width: 1.0d
+			x: 14.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/hypixel/crafting_arrow"
+			rotation: 167.0d
+			width: 1.0d
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			height: 3.0d
+			image: "supplementaries:block/cannon_target_charging"
+			rotation: 0.0d
+			width: 3.0d
+			x: -0.5d
+			y: -0.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["NOTE: The quest with the golden arrows is the quest that will unlock Chapter 2, following this path will take you through the only quests that are required"]
+			icon: "minecraft:oak_log"
+			id: "53EBF4F5536E1B23"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F2E8936AA4C7BF1"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "66F0A819E5EBDBCB"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "Get a log"
+				type: "item"
+			}]
+			title: "Where It All Begins"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["53EBF4F5536E1B23"]
+			id: "4F1926CF5828F8BB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E6EE3323C4CE4AB"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2BA646EE769996D7"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "Literally Your Best Friend"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5C8BF9740039F8AD"]
+			id: "3DEC1B651049BC0D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EADEA21E519ABA4"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "249E3A02126923F8"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1926CF5828F8BB"]
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5C8BF9740039F8AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42DE8E2F46B613D1"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "52473479BE8787D7"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:pickaxes"
+					}
+				}
+				title: "First Pickaxe"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F1926CF5828F8BB"]
+			id: "38C27F2A7F3385B0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "266B86DABBF2784C"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "30398B16D1BD6D95"
+				item: "steampunkrpg_contracts:empty_contract"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4F1926CF5828F8BB"]
+			id: "0A7C9A2061A65986"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "773D4D9532FF13B3"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "66AE5962FDD9ECB0"
+				item: "quest_token_api:quest_master_station"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			description: ["There are many news ways of getting around this beautiful world, from ground, to sky, to water, and even teleport?? Anything is possible!"]
+			id: "5967EEF2A7EFEF77"
+			shape: "octagon"
+			subtitle: "I Believe I Can Flyyy"
+			tasks: [{
+				id: "180DBA3A9561A508"
+				title: "Getting Around"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5967EEF2A7EFEF77"]
+			id: "024D70AB248318BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15FDDCACC11694BF"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1B12D2D562B5A635"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5967EEF2A7EFEF77"]
+			id: "298B016958C15863"
+			min_required_tasks: 1
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22379BFEF0D3A607"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "521ED74349D03515"
+					item: "immersive_aircraft:gyrodyne"
+					type: "item"
+				}
+				{
+					id: "3F05E0C2F98D223B"
+					item: "immersive_aircraft:biplane"
+					type: "item"
+				}
+				{
+					id: "2A4A47D8F1CF4EBE"
+					item: "immersive_aircraft:quadrocopter"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5967EEF2A7EFEF77"]
+			id: "5A6F2ADE8FA5110E"
+			min_required_tasks: 1
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47DCE81D7CE22936"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4B474C073C636EFC"
+					item: "immersive_aircraft:cargo_airship"
+					type: "item"
+				}
+				{
+					id: "607919147AA5ED25"
+					item: "immersive_aircraft:warship"
+					type: "item"
+				}
+				{
+					id: "36BEA815315FF080"
+					item: "immersive_aircraft:airship"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3DEC1B651049BC0D"]
+			id: "0990E9A255105717"
+			subtitle: "You'll need alot for the steampunk age!"
+			tasks: [{
+				id: "3060B4744E16A7B7"
+				item: "minecraft:andesite"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0990E9A255105717"]
+			id: "11A5446B33D6B2F4"
+			subtitle: "The fundamentals of tech"
+			tasks: [{
+				id: "35761B4C015AEDDC"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["11A5446B33D6B2F4"]
+			id: "2D1C28AC75C9A8BD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "05A39C52E688E012"
+					table_id: 5618260505225790032L
+					type: "random"
+				}
+				{
+					auto: "invisible"
+					command: "/gamestage add @p steampunk true"
+					elevate_perms: true
+					id: "116F786564FBBDCA"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "The Factory Calls, The Environment Cries..."
+			tasks: [
+				{
+					id: "1A162E7098B6D674"
+					title: "The Tech Ages"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "1C91EE2DF8621122"
+					item: "quest_token_api:quest_token"
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DEC1B651049BC0D"]
+			id: "382762157A1B79F8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A454BD1D2E60DE2"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0EC8991DEF1FD99A"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["382762157A1B79F8"]
+			icon: "minecraft:fire_charge"
+			id: "17FBE7AF92F316B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48A03F68F3094EC5"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "4285E7E781C37BCF"
+				title: "Go To The Nether"
+				type: "dimension"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["382762157A1B79F8"]
+			id: "4B664D6DAD51C62A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F09A274DF48706A"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "62BF5C70F4A21395"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4B664D6DAD51C62A"]
+			id: "75A74237326487EF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41363894E1BD237F"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "The everything tool"
+			tasks: [{
+				id: "0F1742BEA2C3BD6F"
+				item: {
+					Count: 1
+					id: "mekanismtools:diamond_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"17FBE7AF92F316B3"
+				"2F93BB01F6636C42"
+			]
+			id: "6A365EF3104047BB"
+			shape: "hexagon"
+			tasks: [{
+				id: "71AD0418B12C5D70"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6A365EF3104047BB"]
+			id: "51E5F070EFC025AF"
+			shape: "square"
+			tasks: [{
+				id: "29B9B0EF3EFABF0F"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6A365EF3104047BB"]
+			id: "6413F405606F6BC3"
+			shape: "square"
+			tasks: [{
+				id: "496BC43B51AD5883"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6A365EF3104047BB"]
+			id: "404ECB8E312D58BD"
+			shape: "square"
+			tasks: [{
+				id: "0AEFF0608DC46710"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6A365EF3104047BB"]
+			id: "71525E7574982893"
+			shape: "square"
+			tasks: [{
+				id: "4A9E89E759701F81"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4B664D6DAD51C62A"]
+			description: ["The journey to the end is now completely overhauled! Crafting eyes of ender is no longer the way to get you to the end, instead, you'll have to explore the world and find unique, artifact-like eyes. You'll need to collect atleast 12 different eyes, which are found in many vanilla structures, right-clicking any of these eyes will take you straight to the new stronghold, where you will have to fight mobs and complete puzzles to reach the portal room! "]
+			icon: "minecraft:ender_eye"
+			id: "0DFDB2B1A4078091"
+			rewards: [{
+				id: "7A94FC0E4D05E608"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			subtitle: "An Exciting Journey"
+			tasks: [{
+				id: "06AF09B7A42AAD42"
+				title: "Journey To The End"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			icon: "minecraft:dragon_head"
+			id: "679C56860B5A9C1C"
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Ender Dragon Here I Come!"
+			tasks: [
+				{
+					id: "4B0E1CC7B5DEA51E"
+					title: "Unlock Chapter 2"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					count: 10L
+					id: "7E4ABC0179AAD3BC"
+					item: { Count: 10, id: "quest_token_api:quest_token" }
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: -3.75d
+		}
+		{
+			id: "42482572133B9F6C"
+			tasks: [{
+				id: "5FFD54718BFD5BEB"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "24F220CFA81ED21C"
+			tasks: [{
+				id: "57FD54305216B2C0"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			id: "694B213AB0BA0028"
+			tasks: [{
+				id: "0FC45D826EE179F5"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			id: "00C3CDD159EF8E25"
+			tasks: [{
+				id: "0DC8D46E718F04B6"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["382762157A1B79F8"]
+			id: "2F93BB01F6636C42"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EA85D0222A0F3A7"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "38734BFF4987D3EB"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6A365EF3104047BB"]
+			description: [
+				"A legendary item known as Indestructium Dust was said to possess unimaginable power—able to withstand even the strongest explosions and the toughest of combat. The key to crafting this mystical dust lay in six rare ingredients: Diamond, Gold, Iron, Nether Star, Dragon’s Breath, and an End Crystal. However the most wise of villagers had said this to be a myth"
+				""
+				"I sought these ingredients across the dimensions, seeking to overpower the corrupt bosses. I defeated the Wither in the Nether for the Nether Star, vanquished the Ender Dragon in the End for the Dragon's Breath, and carefully crafted the End Crystal. Finally, with Diamond, Gold, and Iron in hand, I returned to my noble enchanted crafting table."
+				""
+				"As I spent hours in trying different combinations of the ingredients in hope to create this mythical element, a brilliant burst of light erupted. In my hands appeared the Indestructium Dust, a shimmering turqoise powder with unimaginable power. I had finally broken the myth."
+			]
+			id: "73225D98FBFC2D2F"
+			subtitle: "The most valuable dust"
+			tasks: [{
+				id: "4A8D4B869765CA90"
+				item: "steampunkrpg_content:indestructium_dust"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["73225D98FBFC2D2F"]
+			description: ["After many more weeks of gathering the final resources to ignite this powerful dust to a solid ingot to use as a weapon, it turned out blasting the dust inside shulker shells with fire charge proved to be the only way and so there I had it, great power in my hands. And I was soon able to overthrow the corrupt bosses of all the lands and restore balance."]
+			id: "00D4B635FE26F4F5"
+			rewards: [{
+				id: "0AA8A009D9D2D075"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "The Strongest Element"
+			tasks: [{
+				id: "21DF346EBF0CCA84"
+				item: "steampunkrpg_content:indestructium_ingot"
+				title: "&dIndestructium Ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["00D4B635FE26F4F5"]
+			id: "26EDE19C2C330608"
+			tasks: [{
+				id: "6C7F04343385405F"
+				title: "The Most Powerful Armour"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["26EDE19C2C330608"]
+			id: "034729A92EBFDD02"
+			shape: "rsquare"
+			tasks: [{
+				id: "573AB9AB701A41A8"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["26EDE19C2C330608"]
+			id: "727CC4BD1F4DD8F7"
+			shape: "rsquare"
+			tasks: [{
+				id: "4F241796B544D99C"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["26EDE19C2C330608"]
+			id: "562D26F524C6B48A"
+			shape: "rsquare"
+			tasks: [{
+				id: "26869E63D5E4A7EE"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_leggings"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["26EDE19C2C330608"]
+			id: "0E9836ADFD1D5D8B"
+			shape: "rsquare"
+			tasks: [{
+				id: "316E7FD9BBFC990D"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["26EDE19C2C330608"]
+			id: "7E8167A4E21BD620"
+			tasks: [{
+				id: "777C3760CFA70A9D"
+				title: "The Most Powerful Tools"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7E8167A4E21BD620"]
+			id: "715F016119131DD5"
+			shape: "hexagon"
+			tasks: [{
+				id: "72B615B4CE38509A"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["7E8167A4E21BD620"]
+			id: "073618930FF887E2"
+			shape: "hexagon"
+			tasks: [{
+				id: "21361FB3EDC1D77D"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7E8167A4E21BD620"]
+			id: "19B9FECB28E59E96"
+			shape: "hexagon"
+			tasks: [{
+				id: "535A1E6E847D8B97"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7E8167A4E21BD620"]
+			id: "7997E63695FCE409"
+			shape: "hexagon"
+			tasks: [{
+				id: "31FCB9798264690A"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_shovel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7E8167A4E21BD620"]
+			id: "24476293FB5653E0"
+			shape: "hexagon"
+			tasks: [{
+				id: "243AC98619078D36"
+				item: {
+					Count: 1
+					id: "steampunkrpg_content:indestructium_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DEC1B651049BC0D"]
+			description: ["Farmer's Delight offers new and exciting way to create a large variety of exotic foods and dishes, each with their unique benefits, mass production of food is also possible with steampunk technology!"]
+			hide_dependency_lines: true
+			id: "090C96EFC42957D5"
+			subtitle: "let Me Cook"
+			tasks: [{
+				id: "0F81AA342B6DFFCC"
+				item: "farmersdelight:stove"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["090C96EFC42957D5"]
+			id: "4CCA2C4C5BB9388E"
+			tasks: [{
+				id: "376EC28D8BD40608"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["090C96EFC42957D5"]
+			id: "4C8771E11C1E3BFB"
+			tasks: [{
+				id: "7BFF817564A9F3E9"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["090C96EFC42957D5"]
+			id: "24571C28C646A415"
+			tasks: [{
+				id: "212E07B4FC9D9AEE"
+				item: {
+					Count: 1
+					id: "farmersdelight:skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5967EEF2A7EFEF77"]
+			id: "2719AAEE04A0208A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7218B95ECF9168E9"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "0D8EDABA02167E2F"
+				item: {
+					Count: 1
+					id: "naturescompass:naturescompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["17FBE7AF92F316B3"]
+			id: "5FBEFD7DF509E3DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59B35F500062D723"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B3164D080670963"
+				structure: "betterfortresses:fortress"
+				title: "Find the new fortress"
+				type: "structure"
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "39E491529888ECC7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "314629EBCE52D906"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Buried Chests"
+			tasks: [{
+				id: "323DE63AEA4A82B2"
+				item: {
+					Count: 1
+					id: "endrem:black_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "6018D670393A06CC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "000126B5A640C6A3"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Igloos"
+			tasks: [{
+				id: "7FEC5B0DCDFD9EC1"
+				item: {
+					Count: 1
+					id: "endrem:cold_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "6C466DE819ABBB3A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CE48458F075B8A3"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Pillager Outposts"
+			tasks: [{
+				id: "2C5D4109CE2C350B"
+				item: {
+					Count: 1
+					id: "endrem:corrupted_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "4FC5D44AF086E47B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28D04D030001A03C"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Mineshafts"
+			tasks: [{
+				id: "12AFCCA21EFAF217"
+				item: {
+					Count: 1
+					id: "endrem:lost_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "71D96A5EEF30B4D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "754FCFEB8E61EAD2"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Nether Fortresses"
+			tasks: [{
+				id: "1425715A64B95D7F"
+				item: {
+					Count: 1
+					id: "endrem:nether_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "223373BCB5B14998"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "056AB0BBE8E8B034"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Desert Pyramids"
+			tasks: [{
+				id: "05B80A3925D53DC9"
+				item: {
+					Count: 1
+					id: "endrem:old_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "19C6A1EA8F4CD9C2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F2904715F810ED7"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Jungle Pyramids"
+			tasks: [{
+				id: "54B6B4500B8A243D"
+				item: {
+					Count: 1
+					id: "endrem:rogue_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "6D48EE7D4FA554EC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27E2C95BF27D4403"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Found in Bastions treasure chest"
+			tasks: [{
+				id: "1421E70CEDEA6526"
+				item: {
+					Count: 1
+					id: "endrem:cursed_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "63BA89C2D62E1A5C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56C71A8ACB4C4036"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Buy it from a master cleric"
+			tasks: [{
+				id: "15192EDCEF7FBBB4"
+				item: {
+					Count: 1
+					id: "endrem:evil_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "308BDDB1CCCEFBCD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AB279B2EDB527D4"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Get it by Killing Elder Guardian"
+			tasks: [{
+				id: "0769CD4F8ED6EEAA"
+				item: {
+					Count: 1
+					id: "endrem:guardian_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "14AC5F4CEAC38E21"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0300EAFBD8D9B6ED"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Dropped by Evokers"
+			tasks: [{
+				id: "369FF245038B0137"
+				item: {
+					Count: 1
+					id: "endrem:magical_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "5303F836A8F2F586"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26015C9397D645BD"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Craft it using the witch pupil"
+			tasks: [{
+				id: "4372D587FB2646B6"
+				item: {
+					Count: 1
+					id: "endrem:witch_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "4CEDE91D5126B268"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F23181D01CAFC1C"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Craft it using an Undead Soul"
+			tasks: [{
+				id: "0794B034BE482775"
+				item: {
+					Count: 1
+					id: "endrem:undead_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "48FA06D8EA75A7D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7640AC587A588753"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Craft it using aquatic items"
+			tasks: [{
+				id: "1152D03A3B203E72"
+				item: {
+					Count: 1
+					id: "endrem:exotic_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			id: "398268E1EB539F40"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A8C687FCEB701EB"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			subtitle: "Have a small chance to get it when enchanting"
+			tasks: [{
+				id: "5431D10730162591"
+				item: {
+					Count: 1
+					id: "endrem:cryptic_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: -3.5d
+		}
+		{
+			id: "6EA35F05BC4D1E80"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C527706D90137CB"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				biome: "#minecraft:is_ocean"
+				icon: "minecraft:water_bucket"
+				id: "61C22CB995399599"
+				title: "Aquatic Adventures"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "0731DBBB8152FF23"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A976A7CA297D6CB"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D5B0D58AA665983"
+				structure: "#betteroceanmonuments:better_ocean_monuments"
+				title: "Find an Ocean Monument"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["0731DBBB8152FF23"]
+			id: "43C9C6F94AD4D26F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03803E8A91E9E62E"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "593B187AA1ED53BB"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "2E427CB1925ADD77"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5703BEFA25D9233A"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:tortured_soul"
+				icon: "aquamirae:tortured_soul_spawn_egg"
+				id: "27CD23EC8DD2046E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "7028B9E0976744FC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40188104900D1319"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: "aquamirae:captain_cornelia_spawn_egg"
+				id: "38768CD66CA5ACEC"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "32A5681B41A70F78"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29A038D3F2FF9148"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:eel"
+				icon: "aquamirae:eel_spawn_egg"
+				id: "6B224224918464D5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "22FB182590A41C50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43073C03D1098B27"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:maw"
+				icon: "aquamirae:maw_spawn_egg"
+				id: "0FAE73117E292A1A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "460A028A4577E802"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "288509EE5E53CDFD"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:maze_mother"
+				icon: "aquamirae:maze_mother_spawn_egg"
+				id: "7A812713447ABA75"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "5718AC420239C1DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7640DDAA990EE991"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aquamirae:anglerfish"
+				icon: "aquamirae:anglerfish_spawn_egg"
+				id: "1011438867996282"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["6EA35F05BC4D1E80"]
+			id: "0859EEC44D3C3EA4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52D1DDB9A355ED7E"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "5D995611B47239B1"
+				item: "aquamirae:ship_graveyard_echo"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0859EEC44D3C3EA4"]
+			id: "0749915E44244484"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54E4887282F1A31C"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6F914DC30A07B2F7"
+				item: "aquamirae:abyssal_amethyst"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0749915E44244484"]
+			id: "30BAE1E900D39199"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B4F5978BE4D72BE"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0A30B9DAFB52B294"
+				item: {
+					Count: 1
+					id: "aquamirae:divider"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0749915E44244484"]
+			id: "0278DCA9AAB5801A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "494B1AEC8B6237CC"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4DCDB93AEFD4C77F"
+				item: {
+					Count: 1
+					id: "aquamirae:whisper_of_the_abyss"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4F1926CF5828F8BB"]
+			description: ["If you don't already have one, I HIGHLY RECCOMMEND you craft a backpack from sophisticated backpacks, they are really cheap and easy to get, and will make your inventory management so much easier without worrying it will get full!"]
+			id: "10B67F610491552A"
+			rewards: [{
+				id: "183EB8AA33AB05E9"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "PLEASE CRAFT ONE!!!"
+			tasks: [{
+				id: "09D2E6C916A8F5B7"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["382762157A1B79F8"]
+			description: ["Looking to enchant your armours and tools with more control over which enchantments you would like at a fair price, look no further than the enchanting infuser! I highly reccomend using this new table over the old vanilla one, trust me, its alot better..."]
+			id: "5B3DD5C6198F9300"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "75236721EE85E128"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "rsquare"
+			subtitle: "A much better enchanting table!"
+			tasks: [{
+				id: "0D2136B29B4566E8"
+				item: "enchantinginfuser:enchanting_infuser"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["382762157A1B79F8"]
+			description: [
+				"A new dimension is waiting to be explored, delve in to the depths of the void by lingering on top of bedrock for long enough! Heres a full guide about this new dimension and its exciting new content."
+				""
+				"https://voidscape.tamaized.com/index.php/Main_Page"
+			]
+			id: "27A871F060AE811E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54F30070A38CF35B"
+				table_id: 5618260505225790032L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Linger on top of bedrock, and you'll get sucked in to a new dimension!"
+			tasks: [{
+				dimension: "voidscape:void"
+				icon: "voidscape:voidic_crystal"
+				id: "2202ABCD9AAB75CB"
+				title: "Visit the void dimension"
+				type: "dimension"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			hide_dependency_lines: true
+			id: "495B44A89E4CBC41"
+			rewards: [{
+				auto: "invisible"
+				command: "/locate structure minecraft:igloo"
+				elevate_perms: true
+				id: "57887851737BFB5B"
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				id: "7FA280944E932030"
+				title: "Locate"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			hide_dependency_lines: true
+			id: "3CB3330E93B0396E"
+			rewards: [{
+				auto: "invisible"
+				command: "/locate structure minecraft:pillager_outpost"
+				elevate_perms: true
+				id: "5AEF91159A3319E4"
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				id: "0BB1E2714E9DF731"
+				title: "Locate"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			hide_dependency_lines: true
+			id: "25D49E8E678DABD4"
+			rewards: [{
+				auto: "invisible"
+				command: "/locate structure #bettermineshafts:better_mineshafts"
+				elevate_perms: true
+				id: "7535B1E0C6367BE7"
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				id: "6198C4A079380E07"
+				title: "Locate"
+				type: "checkmark"
+			}]
+			x: 12.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			hide_dependency_lines: true
+			id: "3168CCF95DB467DB"
+			rewards: [{
+				auto: "invisible"
+				command: "/locate structure betterdeserttemples:desert_temple"
+				elevate_perms: true
+				id: "30794C6238B6DCEA"
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				id: "44CE307601EB6DB3"
+				title: "Locate"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0DFDB2B1A4078091"]
+			hide_dependency_lines: true
+			id: "1A83B7C6CE8F8C09"
+			rewards: [{
+				auto: "invisible"
+				command: "/locate structure minecraft:jungle_pyramid"
+				elevate_perms: true
+				id: "382494799609ED4A"
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				id: "16DB66C336EDF8E7"
+				title: "Locate"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -6.25d
+		}
+	]
+	title: "&fChapter 1: &a&lExploration&f \\& &6Tech"
+}

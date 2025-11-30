@@ -1,0 +1,1 @@
+mods.recipestages.Recipes.setRecipeStageByMod("space", "ad_astra");

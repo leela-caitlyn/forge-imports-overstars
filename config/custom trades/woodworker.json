@@ -1,0 +1,43 @@
+{
+  "profession": "morevillagers:woodworker",
+  "removeOtherTrades": false,
+  "maxTrades": 3,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:wood_harvest_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:woodworker_wood_harvest_contract_for_empty_contract"
+    },
+    {
+      "offer": {
+        "itemKey": "steampunkrpg_contracts:forester_mission_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "steampunkrpg_contracts:empty_contract",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 1,
+      "priceMultiplier": 0.0,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:woodworker_forester_mission_contract_for_empty_contract"
+    }
+  ]
+}
